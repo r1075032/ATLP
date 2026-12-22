@@ -2,236 +2,91 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Landschap - ATLP</title>
-  <meta name="description" content="Harmonie tussen natuur, landbouw en industrie in het Vlaamse landschap.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landschap, ATLP</title>
+  <meta name="description" content="Landschapsbeheersplannen, natuurcompensatie, landschappelijke inpassing en groenstructuurplannen door ATLP.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header -->
-  <header>
-    <div class="header-container">
-      <a href="index.html" class="logo">
-        <span class="logo-icon"><img src="images/logo-atlp.svg" alt="ATLP"></span>
-      </a>
-      
-      <button class="mobile-menu-toggle">☰</button>
-      
-      <nav id="mainNav">
+  <a class="skip" href="#main">Naar de inhoud</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="images/logo-atlp.svg" alt="ATLP, naar de startpagina" width="507" height="140"></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu>Menu</button>
+      <nav id="menu" class="menu" aria-label="Hoofdmenu">
         <ul>
           <li><a href="tuinen.html">Tuinen</a></li>
           <li><a href="stedenbouw.html">Stedenbouw</a></li>
-          <li><a href="landschap.html" class="active">Landschap</a></li>
+          <li><a href="landschap.html" aria-current="page">Landschap</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
-
-  <!-- Main Content -->
-  <main>
-    <!-- Hero Section -->
-    <section class="hero hero-landschap">
-      <div class="hero-content">
-        <h1>Landschap</h1>
-        <p style="color: #fef3c7;">Harmonie tussen natuur, landbouw en industrie in het Vlaamse landschap</p>
-      </div>
-    </section>
-
-    <!-- Introduction Section -->
-    <section class="section-white">
-      <div class="container">
-        <div style="max-width: 64rem; margin: 0 auto;">
-          <h2 class="mb-4">Het landelijke gebied in Vlaanderen</h2>
-          <p class="text-lg mb-3" style="color: #374151; line-height: 1.75;">
-            In een druk en dicht bebouwd Vlaanderen worden het <strong>landelijke gebied</strong> en 
-            de <strong>open ruimte</strong> schaarser en dus waardevoller.
-          </p>
-          <p class="text-lg mb-3" style="color: #374151; line-height: 1.75;">
-            De ruimteclaims vanuit de industrie, de landbouw, de natuur en het wonen zijn in 
-            iedere regio moeilijker te combineren. Tegelijk zijn de verschillende belangengroepen 
-            er wel van overtuigd dat een gezond evenwicht in iedere regio nodig is.
-          </p>
-          <p class="text-lg mb-3" style="color: #374151; line-height: 1.75;">
-            <strong>Vakkundige begeleiding</strong> is een noodzaak geworden.
-          </p>
-          <p class="text-lg" style="color: #374151; line-height: 1.75;">
-            Door het landschap in zijn veelheid aan facetten te ontleden, wordt het mogelijk 
-            optimale oplossingen te vinden voor het inpassen van nieuwe activiteiten of het 
-            in stand houden van bestaande activiteiten. Uiteraard gaat hierbij telkens ruime 
-            aandacht naar de <strong>ecologische</strong> en de <strong>cultuurhistorische waarden</strong> van 
-            het studiegebied.
-          </p>
+  <main id="main">
+    <section class="head">
+      <div class="wrap">
+        <div>
+          <h1>Landschap</h1>
+          <p>In een druk en dicht bebouwd Vlaanderen worden het landelijke gebied en de open ruimte schaarser, en dus waardevoller.</p>
         </div>
+        <img src="images/foto/landschap-kasteel.webp" alt="Riviertje met een rij bomen in de winterzon" width="939" height="703">
+      </div>
+    </section>
+    <section class="wrap block two two-mid">
+      <img src="images/foto/landschap-cadzand.webp" alt="Duinen en slikken aan de kust bij Cadzand" width="1126" height="752" loading="lazy">
+      <div>
+        <h2>Een evenwicht in ieders belang</h2>
+        <p>De ruimteclaims van industrie, landbouw, natuur en wonen zijn steeds moeilijker te combineren. Toch zijn alle belangengroepen ervan overtuigd dat een gezond evenwicht in ieders belang is. Vakkundige begeleiding is een noodzaak geworden.</p>
+        <p>We ontleden het landschap in al zijn facetten. Zo vinden we de beste oplossing om nieuwe activiteiten in te passen of bedreigde waardevolle elementen in stand te houden, met ruime aandacht voor de ecologische en cultuurhistorische waarde van het gebied.</p>
       </div>
     </section>
 
-    <!-- Services Grid -->
-    <section class="section-gray">
-      <div class="container">
-        <h2 class="text-center mb-8">Enkele bijzondere deelgebieden waarin we al actief zijn</h2>
-        <div class="grid grid-2">
-          <div class="service-card">
-            <div class="service-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">1</div>
-            <h3 class="mb-2">Landschapsbeheersplannen</h3>
-            <p style="color: #374151; line-height: 1.75;">
-              Opzetten van een landschapsbeheersplan voor een bepaalde landschap. 
-              Strategische visie voor duurzaam beheer en ontwikkeling van waardevolle landschappen.
-            </p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">2</div>
-            <h3 class="mb-2">Natuurcompensatie en uitvoeringsbegeleiding</h3>
-            <p style="color: #374151; line-height: 1.75;">
-              Maken van inrichtingsplannen en uitvoeringsdossiers voor natuurcompensatiegebieden, 
-              inclusief uitvoeringsbegeleiding. Zorgen voor ecologische balans en biodiversiteit.
-            </p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">3</div>
-            <h3 class="mb-2">Landschappelijke inpassing</h3>
-            <p style="color: #374151; line-height: 1.75;">
-              De landschappelijke inpassing van allerhande projecten. Nieuwe ontwikkelingen 
-              harmonieus integreren in het bestaande landschap met respect voor de omgeving.
-            </p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">4</div>
-            <h3 class="mb-2">Ruimtelijke analyse</h3>
-            <p style="color: #374151; line-height: 1.75;">
-              Grondige analyse van landschappelijke, ecologische en cultuurhistorische waarden 
-              als basis voor duurzame ruimtelijke ontwikkeling.
-            </p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">5</div>
-            <h3 class="mb-2">Groenstructuurplannen</h3>
-            <p style="color: #374151; line-height: 1.75;">
-              Ontwikkeling van gemeentelijke en regionale groenstructuurplannen voor 
-              samenhangend groenbeleid en ecologische netwerken.
-            </p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">6</div>
-            <h3 class="mb-2">Landschapsvisies</h3>
-            <p style="color: #374151; line-height: 1.75;">
-              Opstellen van lange termijn visies voor landschapsontwikkeling in regionale 
-              context met oog voor alle belanghebbenden.
-            </p>
-          </div>
+    <section class="tint">
+      <div class="wrap block two">
+        <div>
+          <h2>Hierin zijn we al actief</h2>
+          <div class="sheet sheet-gap"><img src="images/foto/tekening-landschap.webp" alt="Vogelvluchttekening van een groene omgeving met bomenrijen" width="800" height="515" loading="lazy"></div>
         </div>
+        <dl class="tasks">
+          <div><dt>Landschapsbeheersplannen</dt><dd>Een beheersplan opzetten voor een beschermd landschap.</dd></div>
+          <div><dt>Natuurcompensatie</dt><dd>Inrichtingsplannen en uitvoeringsdossiers voor natuurcompensatiegebieden, inclusief begeleiding van de uitvoering.</dd></div>
+          <div><dt>Geluidsschermen inpassen</dt><dd>Geluidsschermen een plaats geven in het landschap.</dd></div>
+          <div><dt>Groenstructuurplannen</dt><dd>Een groenstructuurplan opzetten.</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- Approach Section -->
-    <section class="section-white">
-      <div class="container">
-        <div class="grid grid-2" style="align-items: center;">
-          <div>
-            <div class="image-feature">
-              <img src="https://atlp.be/images/landschap/cadzand.JPG" alt="Landschap voorbeelden">
-            </div>
-          </div>
-          <div>
-            <h2 class="mb-4">Onze werkwijze</h2>
-            <div class="approach-item">
-              <div class="approach-bullet amber"></div>
-              <p class="text-lg" style="color: #374151; line-height: 1.75;">
-                <strong>Veelzijdige analyse:</strong> We ontleden het landschap in al zijn facetten 
-                om optimale oplossingen te vinden.
-              </p>
-            </div>
-            <div class="approach-item">
-              <div class="approach-bullet amber"></div>
-              <p class="text-lg" style="color: #374151; line-height: 1.75;">
-                <strong>Ecologische waarden:</strong> Ruime aandacht voor de ecologische en 
-                cultuurhistorische waarden van het studiegebied.
-              </p>
-            </div>
-            <div class="approach-item">
-              <div class="approach-bullet amber"></div>
-              <p class="text-lg" style="color: #374151; line-height: 1.75;">
-                <strong>Evenwicht zoeken:</strong> Combineren van de belangen van industrie, 
-                landbouw, natuur en wonen.
-              </p>
-            </div>
-            <div class="approach-item">
-              <div class="approach-bullet amber"></div>
-              <p class="text-lg" style="color: #374151; line-height: 1.75;">
-                <strong>Duurzame oplossingen:</strong> Strategische visies voor lange termijn 
-                beheer en ontwikkeling.
-              </p>
-            </div>
-          </div>
+    <section class="cta">
+      <div class="wrap">
+        <h2>Een landschapsproject in gedachten?</h2>
+        <p>Bel of mail Marc Proost. Het eerste gesprek is vrijblijvend.</p>
+        <div class="actions">
+          <a class="btn btn-white" href="contact.html">Neem contact op</a>
+          <a class="btn btn-ghost" href="tel:+3214635763">Bel 014 63 57 63</a>
         </div>
-      </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="section-amber">
-      <div class="container text-center" style="position: relative; z-index: 1;">
-        <h2 style="font-size: 2.5rem;">Een landschapsproject in gedachten?</h2>
-        <p class="text-xl mb-4" style="color: #fef3c7;">
-          Laat ons u begeleiden met vakkundige analyse en creatieve, duurzame oplossingen.
-        </p>
-        <a href="contact.html" class="btn btn-amber">Neem contact op</a>
       </div>
     </section>
   </main>
-
-  <!-- Footer -->
-  <footer>
-    <div class="footer-container">
-      <div class="footer-section">
-        <h3>ATLP</h3>
-        <p>Onafhankelijk ontwerp- en adviesbureau</p>
-        <p>Sinds 1993</p>
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <p class="foot-name">ATLP</p>
+        <p>Adviesbureau voor Tuin- en LandschapsPlanning. Onafhankelijk sinds 1993.</p>
       </div>
-      <div class="footer-section">
-        <h3>Navigatie</h3>
-        <ul class="footer-nav">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="tuinen.html">Tuinen</a></li>
-          <li><a href="stedenbouw.html">Stedenbouw</a></li>
-          <li><a href="landschap.html">Landschap</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-section">
-        <h3>Contact</h3>
-        <p>Bredestraat 12<br>2330 Merksplas<br>België</p>
-        <p class="mt-2">Tel: 014 63 57 63</p>
-        <p>Email: <a href="mailto:info@atlp.be">info@atlp.be</a></p>
-      </div>
-    </div>
-    <div class="copyright">
-      <div class="container">
-        <p>&copy; 2025 ATLP. Alle rechten voorbehouden.</p>
-      </div>
+      <address>
+        Marc Proost<br>
+        Bredestraat 12<br>
+        2330 Merksplas, België
+      </address>
+      <p>
+        <a href="tel:+3214635763">014 63 57 63</a><br>
+        <a href="mailto:info@atlp.be">info@atlp.be</a>
+      </p>
     </div>
   </footer>
-
-  <script>
-    function toggleMenu() {
-      const nav = document.getElementById('mainNav');
-      nav.classList.toggle('active');
-    }
-  </script>
-
-  <script>
-document.addEventListener("DOMContentLoaded", function () {
-  const knop = document.querySelector(".mobile-menu-toggle");
-  const menu = document.querySelector("nav");
-
-  knop.addEventListener("click", function () {
-    menu.classList.toggle("active");
-  });
-});
-</script>
+  <script src="menu.js"></script>
 </body>
 </html>

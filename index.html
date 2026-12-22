@@ -2,22 +2,20 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ATLP - Tuin-, Landschaps- en Stedenbouwkundig Adviesbureau</title>
-  <meta name="description" content="Sinds 1993 uw partner in tuin- en landschapsontwerp. ATLP is een onafhankelijk ontwerp- en adviesbureau.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATLP, ontwerp en advies voor tuin, stad en landschap</title>
+  <meta name="description" content="ATLP is een onafhankelijk ontwerp- en adviesbureau in Merksplas. Tuinontwerpen, stedenbouw en landschapsplannen sinds 1993.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header -->
-  <header>
-    <div class="header-container">
-      <a href="index.html" class="logo">
-        <span class="logo-icon"><img src="images/logo-atlp.svg" alt="ATLP"></span>
-      </a>
-      
-      <button class="mobile-menu-toggle">☰</button>
-      
-      <nav id="mainNav">
+  <a class="skip" href="#main">Naar de inhoud</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="images/logo-atlp.svg" alt="ATLP, naar de startpagina" width="507" height="140"></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu>Menu</button>
+      <nav id="menu" class="menu" aria-label="Hoofdmenu">
         <ul>
           <li><a href="tuinen.html">Tuinen</a></li>
           <li><a href="stedenbouw.html">Stedenbouw</a></li>
@@ -27,167 +25,97 @@
       </nav>
     </div>
   </header>
-
-  <!-- Main Content -->
-  <main>
-    <!-- Hero Section -->
-    <section class="hero hero-home">
-      <div class="hero-content">
-        <h1>Welkom bij ATLP</h1>
-        <p>Adviesbureau voor Tuin en LandschapsPlanning</p>
-        <a href="contact.html" class="btn btn-primary">Neem contact op</a>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="section-white">
-      <div class="container">
-        <div class="text-center mb-8">
-          <h2>Over ATLP</h2>
-          <p class="text-xl" style="max-width: 56rem; margin: 0 auto;">
-            Sinds 1993 is A.T.L.P. actief als <strong>onafhankelijk ontwerp- en adviesbureau</strong> op 
-            verschillende terreinen gaande van het oplossen van kleine tuinproblemen, het maken van 
-            tuinontwerpen tot het opstellen van landschapsplannen.
-          </p>
-        </div>
-
-        <!-- Services Grid -->
-        <div class="grid grid-3">
-          <a href="tuinen.html" class="card">
-            <div class="card-image">
-              <img src="https://atlp.be/images/tuin/pop.JPG" alt="Tuinen">
-              <div class="card-overlay" style="background: linear-gradient(to top, rgba(5, 46, 22, 0.9), rgba(5, 46, 22, 0.4), transparent);"></div>
-            </div>
-            <div class="card-content">
-              <h3>Tuinen</h3>
-              <p style="color: #d1d5db; font-size: 0.875rem;">Stadstuinen, landschapstuinen, watertuinen en meer in allerhande stijlen</p>
-            </div>
-          </a>
-
-          <a href="stedenbouw.html" class="card">
-            <div class="card-image">
-              <img src="https://atlp.be/images/stedenbouw/kapellen.JPG" alt="Stedenbouw">
-              <div class="card-overlay" style="background: linear-gradient(to top, rgba(30, 58, 138, 0.9), rgba(30, 58, 138, 0.4), transparent);"></div>
-            </div>
-            <div class="card-content">
-              <h3>Stedenbouw</h3>
-              <p style="color: #d1d5db; font-size: 0.875rem;">Straten, pleinen, parken en duurzame stedelijke oplossingen</p>
-            </div>
-          </a>
-
-          <a href="landschap.html" class="card">
-            <div class="card-image">
-              <img src="https://atlp.be/images/landschap/kasteel.JPG" alt="Landschap">
-              <div class="card-overlay" style="background: linear-gradient(to top, rgba(120, 53, 15, 0.9), rgba(120, 53, 15, 0.4), transparent);"></div>
-            </div>
-            <div class="card-content">
-              <h3>Landschap</h3>
-              <p style="color: #d1d5db; font-size: 0.875rem;">Landschapsplannen, natuurcompensatie en groenstructuurplannen</p>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Philosophy Section -->
-    <section class="section-gray">
-      <div class="container">
-        <h2 class="text-center mb-8">Onze Filosofie</h2>
-        
-        <div style="max-width: 80rem; margin: 0 auto;">
-          <div class="info-box">
-            <p class="text-xl mb-3">
-              Onze ontwerpen zijn <strong>aangepast aan de omgeving</strong>, de architectuur van 
-              gebouwen en de wensen en voorwaarden van de opdrachtgever.
-            </p>
-            <p class="text-xl">
-              De <strong>samenspraak met de opdrachtgever</strong> staat centraal in het ontwerpproces. 
-              Dit leidt tot unieke ontwerpen met creatieve oplossingen.
-            </p>
-          </div>
-
-          <div class="grid grid-3">
-            <div class="feature-card">
-              <div class="feature-icon">✓</div>
-              <h3>Eenvoud siert</h3>
-              <p>Heldere ontwerpen met een duidelijke structuur</p>
-            </div>
-            <div class="feature-card">
-              <div class="feature-icon">✓</div>
-              <h3>Kwaliteit loont</h3>
-              <p>Op termijn altijd rendabel en duurzaam</p>
-            </div>
-            <div class="feature-card">
-              <div class="feature-icon">✓</div>
-              <h3>Flexibele structuren</h3>
-              <p>Eenvoudige structuren verdragen wijzigende details</p>
-            </div>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Van tekening tot tuin, plein en landschap</h1>
+          <p>Sinds 1993 is A.T.L.P. actief als onafhankelijk ontwerp- en adviesbureau. We lossen kleine tuinproblemen op, maken tuinontwerpen en stellen landschapsplannen op.</p>
+          <div class="actions">
+            <a class="btn btn-white" href="contact.html">Neem contact op</a>
+            <a class="btn btn-ghost" href="tuinen.html#proces">Zo werken we</a>
           </div>
         </div>
+        <div class="hero-art">
+          <img src="images/foto/watertuin.webp" alt="Tuin met strakke vijver langs een terras" width="900" height="700">
+          <div class="sheet"><img src="images/foto/tuin-ontwerp.webp" alt="Met de hand getekend en ingekleurd tuinplan" width="565" height="800"></div>
+        </div>
       </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="section-green">
-      <div class="container text-center" style="position: relative; z-index: 1;">
-        <h2 style="font-size: 3rem;">Klaar om uw project te starten?</h2>
-        <p class="text-xl mb-4" style="max-width: 42rem; margin: 0 auto 2.5rem; color: #dcfce7;">
-          Neem contact met ons op voor een vrijblijvend gesprek over uw tuin-, 
-          stedenbouw- of landschapsproject.
-        </p>
-        <a href="contact.html" class="btn btn-secondaryGreen">Contacteer ons</a>
+    <section class="wrap block">
+      <h2>Drie schalen, één manier van werken</h2>
+      <ul class="scales">
+        <li class="scale-1">
+          <a href="tuinen.html"><img src="images/foto/tuin-pop.webp" alt="" width="1043" height="781" loading="lazy"><h3>Tuinen</h3></a>
+          <p>Stadstuinen, landschapstuinen, watertuinen, daktuinen en bedrijfstuinen, van modern tot klassiek.</p>
+        </li>
+        <li class="scale-2">
+          <a href="stedenbouw.html"><img src="images/foto/stedenbouw-kapellen.webp" alt="" width="1126" height="752" loading="lazy"><h3>Stedenbouw</h3></a>
+          <p>Straten, pleinen en parken, ruimtelijke uitvoeringsplannen en de omgeving van scholen, bedrijven en instellingen.</p>
+        </li>
+        <li class="scale-3">
+          <a href="landschap.html"><img src="images/foto/landschap-kasteel.webp" alt="" width="939" height="703" loading="lazy"><h3>Landschap</h3></a>
+          <p>Landschapsplannen, natuurcompensatie, landschappelijke inpassing en groenstructuurplannen.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="tint">
+      <div class="wrap block two">
+        <div>
+          <h2>In samenspraak met u</h2>
+          <p>Onze ontwerpen zijn aangepast aan de omgeving, de architectuur van de gebouwen en de wensen en voorwaarden van de opdrachtgever.</p>
+          <p>De samenspraak met de opdrachtgever staat centraal in het ontwerpproces. Dit leidt tot unieke ontwerpen met creatieve oplossingen.</p>
+          <p>Ons werk was te zien op Tuinexpo Antwerpen.</p>
+        </div>
+        <div class="credo">
+        <blockquote>Eenvoud siert.</blockquote>
+        <blockquote>Kwaliteit is op termijn altijd rendabel.</blockquote>
+        <blockquote>Duidelijke, eenvoudige structuren verdragen wijzigende details.</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block">
+      <h2>Met de hand getekend</h2>
+      <p class="lead">Een plan op papier geeft inzicht in de ruimte, nog voor er een spade in de grond gaat.</p>
+      <ul class="plans">
+        <li><div class="sheet"><img src="images/foto/tekening-plein.webp" alt="Perspectieftekening van een plein met bomen" width="800" height="471" loading="lazy"></div><p>Plein in perspectief</p></li>
+        <li><div class="sheet"><img src="images/foto/tekening-parkplan.webp" alt="Ingekleurd grondplan van een park" width="800" height="588" loading="lazy"></div><p>Parkplan</p></li>
+        <li><div class="sheet"><img src="images/foto/tekening-daktuin.webp" alt="Perspectieftekening van een daktuin met een foto ernaast" width="800" height="566" loading="lazy"></div><p>Daktuin in perspectief</p></li>
+        <li><div class="sheet"><img src="images/foto/tekening-landschap.webp" alt="Vogelvluchttekening van een groene omgeving met bomenrijen" width="800" height="515" loading="lazy"></div><p>Vogelvlucht</p></li>
+      </ul>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2>Een tuin, een plein of een plan in gedachten?</h2>
+        <p>Bel of mail Marc Proost. Het eerste gesprek is vrijblijvend.</p>
+        <div class="actions">
+          <a class="btn btn-white" href="contact.html">Neem contact op</a>
+          <a class="btn btn-ghost" href="tel:+3214635763">Bel 014 63 57 63</a>
+        </div>
       </div>
     </section>
   </main>
-
-  <!-- Footer -->
-  <footer>
-    <div class="footer-container">
-      <div class="footer-section">
-        <h3>ATLP</h3>
-        <p>Onafhankelijk ontwerp- en adviesbureau</p>
-        <p>Sinds 1993</p>
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <p class="foot-name">ATLP</p>
+        <p>Adviesbureau voor Tuin- en LandschapsPlanning. Onafhankelijk sinds 1993.</p>
       </div>
-      <div class="footer-section">
-        <h3>Navigatie</h3>
-        <ul class="footer-nav">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="tuinen.html">Tuinen</a></li>
-          <li><a href="stedenbouw.html">Stedenbouw</a></li>
-          <li><a href="landschap.html">Landschap</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-section">
-        <h3>Contact</h3>
-        <p>Bredestraat 12<br>2330 Merksplas<br>België</p>
-        <p class="mt-2">Tel: 014 63 57 63</p>
-        <p>Email: <a href="mailto:info@atlp.be">info@atlp.be</a></p>
-      </div>
-    </div>
-    <div class="copyright">
-      <div class="container">
-        <p>&copy; 2025 ATLP. Alle rechten voorbehouden.</p>
-      </div>
+      <address>
+        Marc Proost<br>
+        Bredestraat 12<br>
+        2330 Merksplas, België
+      </address>
+      <p>
+        <a href="tel:+3214635763">014 63 57 63</a><br>
+        <a href="mailto:info@atlp.be">info@atlp.be</a>
+      </p>
     </div>
   </footer>
-
-  <script>
-    function toggleMenu() {
-      const nav = document.getElementById('mainNav');
-      nav.classList.toggle('active');
-    }
-  </script>
-
-  <script>
-document.addEventListener("DOMContentLoaded", function () {
-  const knop = document.querySelector(".mobile-menu-toggle");
-  const menu = document.querySelector("nav");
-
-  knop.addEventListener("click", function () {
-    menu.classList.toggle("active");
-  });
-});
-</script>
+  <script src="menu.js"></script>
 </body>
 </html>
