@@ -6,7 +6,7 @@ Vernieuwing van [atlp.be](http://www.atlp.be). De teksten, foto's en tekeningen 
 
 ![Startscherm van ATLP](docs/desktop.webp)
 
-- **Live:** https://r1075032.github.io/ATLP/
+- **Live:** https://lukasgys.github.io/ATLP/
 - **Eerste ontwerp in Figma:** [origineel bestand](https://www.figma.com/design/oXxMf4BL3fo8hWuTN9Knv4)
 - **Wireframes en nieuwe iteratie:** [Figma-pagina](https://www.figma.com/design/humpluMSmWidmJHkqiQh7j?node-id=5-141)
 - **Presentatie:** [Figma Slides](https://www.figma.com/slides/pGMprpRCAy1x8rZMBgTjD9)
@@ -29,4 +29,4 @@ Open `index.html` in een browser. Er is geen installatie nodig.
 - De tekeningen, die grotendeels ontbraken, staan er weer op.
 - Een eigen indeling per pagina in plaats van telkens dezelfde kaarten.
 
-De vorige versie staat onder de tag [`v1-origineel`](https://github.com/r1075032/ATLP/tree/v1-origineel).
+De vorige versie staat onder de tag [`v1-origineel`](https://github.com/lukasgys/ATLP/tree/v1-origineel).
